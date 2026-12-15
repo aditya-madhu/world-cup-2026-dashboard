@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.session.dill
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+data/cleaned_teams.csv
+data/eda_plots/*
+!data/eda_plots/ml_feature_importance.png
