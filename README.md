@@ -2,6 +2,8 @@
 
 Explore how 48 national teams performed across 104 matches and 308 goals. Rank teams by tournament totals or by output per 90 minutes, then compare the numbers behind their ratings.
 
+[Open the live dashboard](https://worldcup2026.streamlit.app/)
+
 ![World Cup dashboard showing tournament totals, the ranking controls, and the overall leaderboard](docs/dashboard.jpg)
 
 ## Try a comparison
