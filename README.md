@@ -50,6 +50,16 @@ python -m uvicorn src.api:app --port 8000
 
 Explore the [interactive API documentation](http://localhost:8000/docs) or request [per-90 rankings](http://localhost:8000/rankings?basis=per90). The [notebooks](notebooks/) walk through the same pipeline in four stages.
 
+### Compare the same teams through the API
+
+Keep Uvicorn running and open [Spain vs England](http://localhost:8000/compare?team1=Spain&team2=England) to inspect the comparison as JSON. Get other team names from [the teams endpoint](http://localhost:8000/teams). In a second terminal, let curl encode spaces in the names for you.
+
+```sh
+curl -G "http://localhost:8000/compare" --data-urlencode "team1=Spain" --data-urlencode "team2=England"
+```
+
+In Windows PowerShell, use `curl.exe`. The API runs on port 8000 independently of the Streamlit dashboard on port 8501.
+
 ## Streamlit Community Cloud
 
 Deploy branch `main` with `streamlit_app.py` as the entrypoint and Python 3.12. The root requirements file installs the dashboard dependencies. Training and API dependencies are optional. [Deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
